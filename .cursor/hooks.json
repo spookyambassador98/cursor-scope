@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [{ "command": "node hook/recorder.mjs" }],
+    "sessionEnd": [{ "command": "node hook/recorder.mjs" }],
+    "beforeSubmitPrompt": [{ "command": "node hook/recorder.mjs" }],
+    "preToolUse": [{ "command": "node hook/recorder.mjs" }],
+    "postToolUse": [{ "command": "node hook/recorder.mjs" }],
+    "postToolUseFailure": [{ "command": "node hook/recorder.mjs" }],
+    "beforeReadFile": [{ "command": "node hook/recorder.mjs" }],
+    "afterFileEdit": [{ "command": "node hook/recorder.mjs" }],
+    "beforeShellExecution": [{ "command": "node hook/recorder.mjs" }],
+    "afterShellExecution": [{ "command": "node hook/recorder.mjs" }],
+    "beforeMCPExecution": [{ "command": "node hook/recorder.mjs" }],
+    "afterMCPExecution": [{ "command": "node hook/recorder.mjs" }],
+    "subagentStart": [{ "command": "node hook/recorder.mjs" }],
+    "subagentStop": [{ "command": "node hook/recorder.mjs" }],
+    "afterAgentThought": [{ "command": "node hook/recorder.mjs" }],
+    "afterAgentResponse": [{ "command": "node hook/recorder.mjs" }],
+    "preCompact": [{ "command": "node hook/recorder.mjs" }],
+    "stop": [{ "command": "node hook/recorder.mjs" }]
+  }
+}
